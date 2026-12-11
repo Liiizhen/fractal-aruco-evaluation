@@ -1,0 +1,122 @@
+{
+  "production_source_sha256": "284a4af7b2ae014bfbd8022dc45443501575a1716cb51d241151b6414446fa15",
+  "before_api_patch_source_sha256": "26570b03e0f50382a663f3ca345351acd18c603f3a54b183ce9ba8cc30d939c7",
+  "archived_algorithm_source_sha256": "b8e6da0ab732b9f3a7f1be1a9dd825bbe17c0d473458b61f43995e320094a58c",
+  "linked_library_sha256": "bd62b300acff3ee3308edc98dc0173298e57ca7ebefafa5b531372dbdd7085f6",
+  "frames": 3091,
+  "export_records": 6182,
+  "equal_fields": [
+    "error",
+    "ids",
+    "corners",
+    "p2",
+    "p3",
+    "pose_raw",
+    "pose_robust"
+  ],
+  "outputs_equal_before_after": true,
+  "outputs_equal_to_archived_F": true,
+  "correctness": {
+    "raw_pose_passes": 390,
+    "visible_correct_2px": 24444,
+    "harmful_hidden_outside": 0,
+    "accurate_partial": 4
+  },
+  "tests": {
+    "total": 16,
+    "geometric_and_api": 11,
+    "yaml": 5,
+    "shuffled_repeats": 3,
+    "each_repeat_passed": 16
+  },
+  "protocol": {
+    "hardware": "Apple M4",
+    "threads": 1,
+    "shared_libraries_for_both_versions": true,
+    "order": "alternate by frame",
+    "warmup": 1,
+    "timed": 3,
+    "statistic": "median",
+    "constructor_and_io_excluded": true
+  },
+  "occ2_stability_protocol": {
+    "frames": 200,
+    "warmup_each": 2,
+    "timed_each": 9,
+    "order": "alternate each individual timed call",
+    "detectors": "one instance per method per image",
+    "constructor_and_io_excluded": true
+  },
+  "timing": {
+    "synthetic": {
+      "before": {
+        "frames": 396,
+        "mean_ms": 1.393550797979798,
+        "p95_ms": 3.70348
+      },
+      "after": {
+        "frames": 396,
+        "mean_ms": 1.4095269797979797,
+        "p95_ms": 3.7981125000000002
+      }
+    },
+    "photo": {
+      "before": {
+        "frames": 2200,
+        "mean_ms": 7.7201121,
+        "p95_ms": 12.117184999999997
+      },
+      "after": {
+        "frames": 2200,
+        "mean_ms": 7.733421213636364,
+        "p95_ms": 12.11831
+      }
+    },
+    "blender": {
+      "before": {
+        "frames": 432,
+        "mean_ms": 1.2383718564814814,
+        "p95_ms": 2.663889499999999
+      },
+      "after": {
+        "frames": 432,
+        "mean_ms": 1.2376487152777778,
+        "p95_ms": 2.7315535
+      }
+    },
+    "occ2_interleaved": {
+      "before": {
+        "frames": 200,
+        "mean_ms": 11.29784146,
+        "p95_ms": 15.67851695
+      },
+      "after": {
+        "frames": 200,
+        "mean_ms": 11.29413165,
+        "p95_ms": 15.619658349999998
+      }
+    }
+  },
+  "review": {
+    "code": "approve; zero known P1/P2",
+    "scope": "Focused independent code review and five added regression groups; final two-line lookup refinement read-reviewed.",
+    "integration": "Local Draft ready; independently rechecked final raw arrays, timings, hashes, test logs and updated draft/report; no new in-scope blocker.",
+    "affiliation": "Independent local review against OpenCV maintainer criteria, not an official OpenCV approval."
+  },
+  "submission": {
+    "local_opencv_branch": "feat/fractal-correspondence-filter",
+    "local_extra_branch": "feat/fractal-correspondence-filter",
+    "published": false
+  },
+  "integration_scope": "Apple M4 Release. Official Python wrapper generation/compilation/import and unchanged C++ sample passed. Full OpenCV/Python suites and other platforms remain outside this local validation.",
+  "doxygen": {
+    "version": "1.18.0",
+    "public_header_warnings": 0
+  },
+  "portable_maintainer_harness": {
+    "configure_and_build_passed": true,
+    "smoke_inputs": 4,
+    "shared_library_pair": true,
+    "source_root_option": "OPENCV_SOURCE_DIR"
+  }
+}
